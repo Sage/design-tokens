@@ -1410,8 +1410,17 @@
         },
         "nav": {
           "active": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "0.3",
+                  "space": "lch"
+                }
+              }
+            },
             "$type": "color",
-            "$value": "{core.color.brand.80}",
+            "$value": "{core.color.white}",
             "$description": "active bg for nav items"
           },
           "default": {
@@ -1433,8 +1442,17 @@
             "$value": "{core.color.smoke.70}"
           },
           "hover": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "0.25",
+                  "space": "lch"
+                }
+              }
+            },
             "$type": "color",
-            "$value": "{core.color.brand.70}",
+            "$value": "{core.color.white}",
             "$description": "hover bg for nav items"
           },
           "selected": {
@@ -1458,8 +1476,17 @@
           },
           "inverse": {
             "active": {
+              "$extensions": {
+                "studio.tokens": {
+                  "modify": {
+                    "type": "alpha",
+                    "value": "0.3",
+                    "space": "lch"
+                  }
+                }
+              },
               "$type": "color",
-              "$value": "{core.color.brand.80}",
+              "$value": "{core.color.white}",
               "$description": "active bg for nav items"
             },
             "default": {
@@ -1481,8 +1508,17 @@
               "$value": "{core.color.smoke.70}"
             },
             "hover": {
+              "$extensions": {
+                "studio.tokens": {
+                  "modify": {
+                    "type": "alpha",
+                    "value": "0.25",
+                    "space": "lch"
+                  }
+                }
+              },
               "$type": "color",
-              "$value": "{core.color.brand.70}",
+              "$value": "{core.color.white}",
               "$description": "hover bg for nav items"
             },
             "selected": {
