@@ -3,7 +3,7 @@
     "primary": {
       "bg-active": {
         "$type": "color",
-        "$value": "{mode.color.action.nav.active}"
+        "$value": "{mode.color.action.nav.inverse.active}"
       },
       "bg-default": {
         "$type": "color",
@@ -11,7 +11,7 @@
       },
       "bg-hover": {
         "$type": "color",
-        "$value": "{mode.color.action.nav.hover}"
+        "$value": "{mode.color.action.nav.inverse.hover}"
       },
       "bg-child": {
         "$type": "color",
@@ -23,8 +23,8 @@
       },
       "bg-selected": {
         "$type": "color",
-        "$value": "{mode.color.generic.fg.soft}",
-        "$description": "selected keyline under item"
+        "$value": "{mode.color.action.nav.inverse.selected}",
+        "$description": "selected keyline under menu item"
       },
       "border-default": {
         "$type": "color",
@@ -38,7 +38,7 @@
       },
       "label-active": {
         "$type": "color",
-        "$value": "{mode.color.action.nav.withActive}"
+        "$value": "{mode.color.action.nav.inverse.withActive}"
       },
       "label-default": {
         "$type": "color",
@@ -50,13 +50,13 @@
       },
       "label-hover": {
         "$type": "color",
-        "$value": "{mode.color.action.nav.withHover}"
+        "$value": "{mode.color.action.nav.inverse.withHover}"
       }
     },
     "secondary": {
       "bg-active": {
         "$type": "color",
-        "$value": "{mode.color.action.nav.active}"
+        "$value": "{mode.color.action.nav.inverse.active}"
       },
       "bg-default": {
         "$type": "color",
@@ -64,11 +64,11 @@
       },
       "bg-hover": {
         "$type": "color",
-        "$value": "{mode.color.action.nav.hover}"
+        "$value": "{mode.color.action.nav.inverse.hover}"
       },
       "bg-selected": {
         "$type": "color",
-        "$value": "{mode.color.generic.fg.soft}",
+        "$value": "{mode.color.action.nav.inverse.selected}",
         "$description": "selected keyline under item"
       },
       "divider": {
@@ -78,7 +78,7 @@
       },
       "label-active": {
         "$type": "color",
-        "$value": "{mode.color.action.nav.withActive}"
+        "$value": "{mode.color.action.nav.inverse.withActive}"
       },
       "label-default": {
         "$type": "color",
@@ -86,12 +86,12 @@
       },
       "label-defaultAlt": {
         "$type": "color",
-        "$value": "{mode.color.generic.txt.inverse.moderate}",
+        "$value": "{mode.color.action.nav.inverse.withDefaultAlt}",
         "$description": "subheader text within a menu"
       },
       "label-hover": {
         "$type": "color",
-        "$value": "{mode.color.action.nav.withHover}"
+        "$value": "{mode.color.action.nav.inverse.withHover}"
       }
     },
     "tertiary": {
@@ -117,7 +117,7 @@
       },
       "bg-selected": {
         "$type": "color",
-        "$value": "{mode.color.generic.fg.firm}",
+        "$value": "{mode.color.action.nav.selected}",
         "$description": "selected keyline under item"
       },
       "border-default": {
