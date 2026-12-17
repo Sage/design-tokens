@@ -12,13 +12,13 @@ describe("modernisation tokens", () => {
       buttonTypicalToggleBgDefault: "var(--mode-color-generic-bg-faint)",
       buttonTypicalToggleBorderDefault: "var(--mode-color-none)",
       containerModalBorderDefault: "var(--mode-color-none)",
-      containerStandardBorderDefault: "var(--mode-color-generic-fg-faint)",
+      containerStandardBorderDefault: "var(--mode-color-generic-fg-delicate)",
       logoSageInverseBgDefault: "var(--mode-color-brand-default)",
-      navPrimaryBgActive: "var(--mode-color-generic-bg-delicate)",
+      navPrimaryBgActive: "var(--mode-color-generic-bg-transparent-delicate)",
       navPrimaryBgDefault: "var(--mode-color-generic-surface-trace)",
       navPrimaryBgChild: "var(--mode-color-generic-surface-trace)",
       navPrimaryBgChildAlt: "var(--mode-color-generic-surface-trace)",
-      navPrimaryBgHover: "var(--mode-color-generic-bg-faint)",
+      navPrimaryBgHover: "var(--mode-color-generic-bg-transparent-faint)",
       navPrimaryBgSelected: "var(--mode-color-generic-bg-inverse-nought)",
       navPrimaryBorderDefault: "var(--mode-color-none)",
       navPrimaryDivider: "var(--mode-color-generic-fg-soft)",
@@ -42,6 +42,6 @@ describe("modernisation tokens", () => {
 
   it("keeps overrides out of standard component outputs", () => {
     const nav = JSON.parse(readFileSync(resolve(distPath, "json/components/nav.json"), "utf8"));
-    expect(nav.navPrimaryBgActive).toBe("var(--mode-color-action-nav-active)");
+    expect(nav.navPrimaryBgActive).toBe("var(--mode-color-action-nav-inverse-active)");
   });
 });

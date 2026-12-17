@@ -452,6 +452,20 @@
               "$type": "color",
               "$value": "{core.color.white}"
             },
+            "moderate": {
+              "$extensions": {
+                "studio.tokens": {
+                  "modify": {
+                    "type": "alpha",
+                    "value": "0.20",
+                    "space": "lch",
+                    "color": "{core.color.white} "
+                  }
+                }
+              },
+              "$type": "color",
+              "$value": "{core.color.white}"
+            },
             "inverse": {
               "nought": {
                 "$type": "color",
@@ -489,6 +503,19 @@
                     "modify": {
                       "type": "alpha",
                       "value": "0.15",
+                      "space": "lch"
+                    }
+                  }
+                },
+                "$type": "color",
+                "$value": "{core.color.storm.60}"
+              },
+              "moderate": {
+                "$extensions": {
+                  "studio.tokens": {
+                    "modify": {
+                      "type": "alpha",
+                      "value": "0.20",
                       "space": "lch"
                     }
                   }
@@ -706,7 +733,20 @@
               "studio.tokens": {
                 "modify": {
                   "type": "alpha",
-                  "value": "0.10",
+                  "value": "0.1",
+                  "space": "lch"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{core.color.white}"
+          },
+          "delicate": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "0.15",
                   "space": "lch"
                 }
               }
@@ -1410,8 +1450,17 @@
         },
         "nav": {
           "active": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "0.12",
+                  "space": "lch"
+                }
+              }
+            },
             "$type": "color",
-            "$value": "{core.color.brand.80}",
+            "$value": "{core.color.white}",
             "$description": "active bg for nav items"
           },
           "default": {
@@ -1433,9 +1482,23 @@
             "$value": "{core.color.smoke.70}"
           },
           "hover": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "0.1",
+                  "space": "lch"
+                }
+              }
+            },
             "$type": "color",
-            "$value": "{core.color.brand.70}",
+            "$value": "{core.color.white}",
             "$description": "hover bg for nav items"
+          },
+          "selected": {
+            "$type": "color",
+            "$value": "{core.color.brand.50}",
+            "$description": "selected keyline to show what nav item is currently open"
           },
           "withActive": {
             "$type": "color",
@@ -1453,30 +1516,55 @@
           },
           "inverse": {
             "active": {
+              "$extensions": {
+                "studio.tokens": {
+                  "modify": {
+                    "type": "alpha",
+                    "value": "0.12",
+                    "space": "lch"
+                  }
+                }
+              },
               "$type": "color",
-              "$value": "{core.color.brand.80}",
+              "$value": "{core.color.white}",
               "$description": "active bg for nav items"
             },
             "default": {
               "$type": "color",
-              "$value": "{core.color.white}"
+              "$value": "{core.color.black}",
+              "$description": "default bg for global nav"
             },
             "defaultAlt": {
               "$type": "color",
-              "$value": "{core.color.storm.5}"
+              "$value": "{core.color.smoke.90}",
+              "$description": "default bg for left nav container"
             },
             "child": {
               "$type": "color",
-              "$value": "{core.color.white}"
+              "$value": "{core.color.smoke.80}"
             },
             "childAlt": {
               "$type": "color",
-              "$value": "{core.color.storm.10}"
+              "$value": "{core.color.smoke.70}"
             },
             "hover": {
+              "$extensions": {
+                "studio.tokens": {
+                  "modify": {
+                    "type": "alpha",
+                    "value": "0.1",
+                    "space": "lch"
+                  }
+                }
+              },
               "$type": "color",
-              "$value": "{core.color.brand.70}",
+              "$value": "{core.color.white}",
               "$description": "hover bg for nav items"
+            },
+            "selected": {
+              "$type": "color",
+              "$value": "{core.color.brand.50}",
+              "$description": "selected keyline to show what nav item is currently open"
             },
             "withActive": {
               "$type": "color",
@@ -1485,7 +1573,7 @@
             },
             "withDefault": {
               "$type": "color",
-              "$value": "{mode.color.generic.txt.inverse.severe}"
+              "$value": "{mode.color.generic.txt.severe}"
             },
             "withDefaultAlt": {
               "$extensions": {
@@ -1498,13 +1586,13 @@
                 }
               },
               "$type": "color",
-              "$value": "{core.color.black}",
+              "$value": "{core.color.white}",
               "$description": "used for subheaders within primary nav"
             },
             "withHover": {
               "$type": "color",
               "$value": "{core.color.white}",
-              "$description": "hover bg for nav items"
+              "$description": "hov bg for nav items"
             }
           }
         },
@@ -1791,7 +1879,7 @@
         "warning": {
           "default": {
             "$type": "color",
-            "$value": "{core.color.tangerine.40}"
+            "$value": "{core.color.tangerine.20}"
           },
           "defaultAlt": {
             "$type": "color",
@@ -2122,7 +2210,7 @@
         "priority": {
           "default": {
             "$type": "color",
-            "$value": "{core.color.plum.40}"
+            "$value": "{core.color.plum.20}"
           },
           "defaultAlt": {
             "$type": "color",
@@ -2189,7 +2277,7 @@
         "info": {
           "default": {
             "$type": "color",
-            "$value": "{core.color.azure.40}"
+            "$value": "{core.color.azure.20}"
           },
           "defaultAlt": {
             "$type": "color",
@@ -2244,7 +2332,7 @@
         "negative": {
           "default": {
             "$type": "color",
-            "$value": "{core.color.blush.40}"
+            "$value": "{core.color.blush.20}"
           },
           "defaultAlt": {
             "$type": "color",
@@ -2286,7 +2374,7 @@
         "neutral": {
           "default": {
             "$type": "color",
-            "$value": "{core.color.smoke.40}"
+            "$value": "{core.color.smoke.20}"
           },
           "defaultAlt": {
             "$type": "color",
@@ -2328,7 +2416,7 @@
         "positive": {
           "default": {
             "$type": "color",
-            "$value": "{core.color.emerald.40}"
+            "$value": "{core.color.emerald.20}"
           },
           "defaultAlt": {
             "$type": "color",
