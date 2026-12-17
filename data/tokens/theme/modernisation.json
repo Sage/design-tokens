@@ -1,14 +1,142 @@
 {
   "button": {
     "typical": {
+      "secondary": {
+        "bg-active": {
+          "$type": "color",
+          "$value": "{mode.color.action.grayscale.activeAlt}"
+        },
+        "bg-default": {
+          "$type": "color",
+          "$value": "{mode.color.none}"
+        },
+        "bg-hover": {
+          "$type": "color",
+          "$value": "{mode.color.action.grayscale.hoverAlt}"
+        },
+        "border-active": {
+          "$type": "color",
+          "$value": "{mode.color.action.grayscale.active}"
+        },
+        "border-default": {
+          "$type": "color",
+          "$value": "{mode.color.action.grayscale.defaultAlt}"
+        },
+        "border-hover": {
+          "$type": "color",
+          "$value": "{mode.color.action.grayscale.default}"
+        },
+        "inverse": {
+          "bg-active": {
+            "$type": "color",
+            "$value": "{mode.color.action.grayscale.inverse.activeAlt}"
+          },
+          "bg-default": {
+            "$type": "color",
+            "$value": "{mode.color.none}"
+          },
+          "bg-hover": {
+            "$type": "color",
+            "$value": "{mode.color.action.grayscale.inverse.hoverAlt}"
+          },
+          "border-active": {
+            "$type": "color",
+            "$value": "{mode.color.action.grayscale.inverse.active}"
+          },
+          "border-default": {
+            "$type": "color",
+            "$value": "{mode.color.action.grayscale.inverse.defaultAlt}"
+          },
+          "border-hover": {
+            "$type": "color",
+            "$value": "{mode.color.action.grayscale.inverse.withHover}"
+          }
+        }
+      },
+      "tertiary": {
+        "bg-active": {
+          "$type": "color",
+          "$value": "{mode.color.action.grayscale.activeAlt}"
+        },
+        "bg-default": {
+          "$type": "color",
+          "$value": "{mode.color.none}"
+        },
+        "bg-hover": {
+          "$type": "color",
+          "$value": "{mode.color.action.grayscale.hoverAlt}"
+        },
+        "border-active": {
+          "$type": "color",
+          "$value": "{mode.color.action.grayscale.active}"
+        },
+        "border-default": {
+          "$type": "color",
+          "$value": "{mode.color.action.grayscale.defaultAlt}"
+        },
+        "border-hover": {
+          "$type": "color",
+          "$value": "{mode.color.action.grayscale.default}"
+        },
+        "inverse": {
+          "bg-active": {
+            "$type": "color",
+            "$value": "{mode.color.action.grayscale.inverse.activeAlt}"
+          },
+          "bg-default": {
+            "$type": "color",
+            "$value": "{mode.color.none}"
+          },
+          "bg-hover": {
+            "$type": "color",
+            "$value": "{mode.color.action.grayscale.inverse.hoverAlt}"
+          },
+          "border-active": {
+            "$type": "color",
+            "$value": "{mode.color.action.grayscale.inverse.active}"
+          },
+          "border-default": {
+            "$type": "color",
+            "$value": "{mode.color.action.grayscale.inverse.defaultAlt}"
+          },
+          "border-hover": {
+            "$type": "color",
+            "$value": "{mode.color.action.grayscale.inverse.withHover}"
+          }
+        }
+      },
       "toggle": {
+        "bg-active": {
+          "$type": "color",
+          "$value": "{mode.color.action.grayscale.inverse.active}"
+        },
+        "bg-activeHover": {
+          "$type": "color",
+          "$value": "{mode.color.action.grayscale.hoverAlt}"
+        },
         "bg-default": {
           "$type": "color",
           "$value": "{mode.color.generic.bg.faint}"
         },
+        "border-active": {
+          "$type": "color",
+          "$value": "{mode.color.action.grayscale.defaultAlt}"
+        },
+        "border-activeHover": {
+          "$type": "color",
+          "$value": "{mode.color.action.grayscale.active}"
+        },
         "border-default": {
           "$type": "color",
           "$value": "{mode.color.none}"
+        },
+        "label-activeHover": {
+          "$type": "color",
+          "$value": "{mode.color.action.grayscale.withActiveAlt}"
+        },
+        "label-active": {
+          "$type": "color",
+          "$value": "{mode.color.action.grayscale.withActiveAlt}"
         }
       }
     }
@@ -24,6 +152,17 @@
       "border-default": {
         "$type": "color",
         "$value": "{mode.color.generic.fg.delicate}"
+      }
+    }
+  },
+  "logo": {
+    "sage": {
+      "inverse": {
+        "bg-default": {
+          "$type": "color",
+          "$value": "{mode.color.brand.default}",
+          "$description": "sage logo"
+        }
       }
     }
   },
@@ -79,17 +218,6 @@
       "label-hover": {
         "$type": "color",
         "$value": "{mode.color.action.nav.withDefault}"
-      }
-    }
-  },
-  "logo": {
-    "sage": {
-      "inverse": {
-        "bg-default": {
-          "$type": "color",
-          "$value": "{mode.color.brand.default}",
-          "$description": "sage logo"
-        }
       }
     }
   },
